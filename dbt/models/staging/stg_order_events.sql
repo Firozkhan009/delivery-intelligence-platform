@@ -1,0 +1,20 @@
+select
+    event_id,
+    event_type,
+    event_time,
+    order_id,
+    customer_id,
+    restaurant_id,
+    courier_id,
+    city,
+    zone,
+    lat,
+    lon,
+    cuisine,
+    items_count,
+    order_value,
+    currency,
+    payment_method,
+    distance_km,
+    order_value_missing
+from {{ source('raw', 'order_events_silver') }}

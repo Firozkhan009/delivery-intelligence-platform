@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: raw
+    database: DIP
+    schema: RAW
+    tables:
+      - name: order_events_silver
+        columns:
+          - name: event_id
+            data_tests:
+              - not_null
+              - unique
+          - name: event_type
+            data_tests:
+              - accepted_values:
+                  values:
+                    - order_created
+                    - restaurant_accepted
+                    - courier_assigned
+                    - order_picked_up
+                    - order_delivered
+                    - order_cancelled

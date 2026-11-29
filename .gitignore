@@ -232,3 +232,15 @@ spark-warehouse/
 metastore_db/
 derby.log
 data_*/
+
+# Stage 4
+.env.*
+!.env.example
+.snowflake/
+*.p8
+*.pem
+data_export/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/

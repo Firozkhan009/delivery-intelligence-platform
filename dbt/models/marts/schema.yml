@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: One row per order with lifecycle timestamps and durations.
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: created_at
+        data_tests:
+          - not_null
+      - name: order_status
+        data_tests:
+          - accepted_values:
+              values: [delivered, cancelled, in_progress]
+  - name: mart_daily_kpis
+    description: Daily orders, cancellations and delivery time per city.
+  - name: mart_zone_hourly_demand
+    description: Orders created per zone per hour (input to the demand forecast).
