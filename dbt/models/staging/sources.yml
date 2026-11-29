@@ -14,10 +14,11 @@ sources:
           - name: event_type
             data_tests:
               - accepted_values:
-                  values:
-                    - order_created
-                    - restaurant_accepted
-                    - courier_assigned
-                    - order_picked_up
-                    - order_delivered
-                    - order_cancelled
+                  arguments:
+                    values:
+                      - order_created
+                      - restaurant_accepted
+                      - courier_assigned
+                      - order_picked_up
+                      - order_delivered
+                      - order_cancelled

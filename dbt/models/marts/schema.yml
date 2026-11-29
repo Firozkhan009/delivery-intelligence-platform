@@ -14,7 +14,8 @@ models:
       - name: order_status
         data_tests:
           - accepted_values:
-              values: [delivered, cancelled, in_progress]
+              arguments:
+                values: [delivered, cancelled, in_progress]
   - name: mart_daily_kpis
     description: Daily orders, cancellations and delivery time per city.
   - name: mart_zone_hourly_demand
